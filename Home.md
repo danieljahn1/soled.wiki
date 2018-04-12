@@ -25,7 +25,7 @@ Components
 * User
 
 ####
-* MasterContext
+* [MasterContext](https://github.com/danieljahn1/soled/wiki/Master-Context)
 
 ### Controllers
 * AuctionController
